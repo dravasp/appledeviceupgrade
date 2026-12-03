@@ -7,6 +7,565 @@ teardown documentation (Apple service manuals).
 Apple, MacBook, MacBook Pro, and MacBook Air are trademarks of Apple Inc.
 This project is not affiliated with or endorsed by Apple Inc.   
 
+Trademarks associated with materials referred to in COMSOL software, COMSOL documentation, and other COMSOL publications can be found on the "Material Name Trademarks" tab of the present page.
+
+Material Name Trademarks
+Various material names appear in COMSOL software, COMSOL documentation, and other COMSOL publications. Some of these materials are proprietary to particular companies that produce them. Some of these materials appear in connection with arrangements that COMSOL has with the producers of such materials. Others, which do not appear in connection with any such arrangements with the producers of such materials, may nonetheless, in certain cases, be proprietary.
+
+Below is a list of trademarks of producers of such proprietary materials. COMSOL endeavors to identify such trademarks but cannot guaranty the trademark status of each material name appearing in COMSOL software, COMSOL documentation, and other COMSOL publications.
+
+Trademark Attribution
+
+420M	420M is a registered trademark of A. Finkl & Sons Co Corporation.
+ABLESTIK	ABLESTIK is a registered trademark of Henkel AG & Co. KGaA.
+Acetron	Acetron is a trademark of Mitsubishi Chemical Advanced Materials Inc.
+Acrylite	Acrylite is a registered trademark of Roehm America LLC.
+ACRYMID	ACRYMID is a registered trademark of Roehm America LLC.
+ACUBE	ACUBE is a registered trademark of CRS Holdings, LLC.
+Acudel	Acudel is a registered trademark of Solvay Specialty Polymers USA, LLC.
+AD Series	AD Series is a registered trademark of Rogers Corporation.
+AD730	AD730 is a registered trademark of Aubert & Duval Société.
+AEREX	AEREX is a registered trademark of SPS Technologies, LLC.
+Aermet	Aermet is a registered trademark of CRS Holdings, Inc.
+AF 32	AF 32 is a registered trademark of Schott Aktiengesellschaft.
+AlBeMet	AlBeMet is a registered trademark of Materion Brush Inc.
+ALCHROME	ALCHROME is a registered trademark of CRS Holdings, LLC.
+Alextra	Alextra is a trademark of Sekisui Kydex, LLC.
+Alkrothal	Alkrothal is registered trademark of Kanthal AB.
+ALLEN	ALLEN is a registered trademark of Sekisui Kydex, LLC.
+ALON	ALON is a registered trademark of Surmet Corp.
+Altron	Altron is a trademark of Mitsubishi Chemical Advanced Materials Inc.
+Alumel	Alumel is a registered trademark of Conceptech, Inc.
+Amodel	Amodel is a registered trademark of Solvay Specialty Polymers USA, LLC.
+AMPCO	AMPCO is a registered trademark of Ampco Metal Inc.
+AMPCOLOY	AMPCOLOY is a registered trademark of Ampco Metal Inc.
+Antero	Antero is a registered trademark of Stratasys, Inc.
+Anviloy	Anviloy is a registered trademark of Astaras Inc.
+Apec	Apec is a registered trademark of Covestro Intellectual Property GmbH & Co. KG.
+API	API is a registered trademark of the American Petroleum Institute
+Apiezon	Apiezon is a registered trademark of M&I Materials Ltd.
+Araldite	Araldite is a registered trademark of Huntsman Advanced Materials Licensing (Switzerland) GmbH.
+Armco	Armco is a registered trademark of Cleveland-Cliffs Steel Corporation.
+Arnon	Arnon is a registered trademark of Arnold Magnetic Technologies Corporation.
+ASME	ASME is a registered trademark of The American Society of Mechanical Engineers.
+ASTM	ASTM is a registered trademark of the American Society for Testing and Materials.
+ASTRA, CORNING, EAGLE XG, HPFS, GORILLA, LOTUS, ULE and Victus	Material Data supplied by Corning Incorporated, www.corning.com. ASTRA, CORNING, EAGLE XG, HPFS, GORILLA, LOTUS NXT, ULE and Victus are trademarks or registered trademarks of Corning Incorporated.
+Astra	Astra is a registered trademark of Isola USA Corp.
+ATI 425	ATI 425 is a registered trademark of Ati Properties, LLC.
+Aurum	Aurum is a registered trademark of Mitsui Chemicals, Inc.
+AvaSpire	AvaSpire is a registered trademark of Solvay Corporation.
+Avient	Avient is a registered trademark of Avient Corporation.
+B 270	B 270 is a registered trademark of Schott AG.
+Bakelite	Bakelite is a registered trademark of Bakelite LLC.
+Bayfol	Bayfol is a registered trademark of Covestro Intellectual Property GmbH & Co. KG.
+Beralcast	Beralcast is a registered trademark of IBC Engineered Materials Corp.
+Betamate	Betamate is a registered trademark of DDP Specialty Electronic Materials US, LLC.
+BEYOLEX	BEYOLEX is a registered trademark of Panasonic Holdings Corporation.
+BioBlu	BioBlu is a registered trademark of CRS Holdings, LLC.
+BioDur	BioDur is a registered trademark of CRS Holdings, LLC.
+BIPAX	BIPAX is a registered trademark of Henkel IP & Holding GmbH.
+Bomatec	Bomatec is a registered trademark of Bomatec Holding AG.
+Borofloat	Borofloat is a registered trademark of Schott AG.
+Borotron	Borotron is a trademark of Mitsubishi Chemical Advanced Materials Inc.
+Brightray	Brightray is a registered trademark of Special Metals Wiggin Limited.
+Calcarb	Calcarb is a registered trademark of MERSEN SCOTLAND HOLYTOWN LTD.
+Capron	Capron is a registered trademark of BASF SE.
+Cargille	Cargille is a registered trademark of Cargille-Sacher Laboratories, Inc.
+CARLITE	CARLITE is a registered trademark of Cleveland-Cliffs Steel Corporation.
+Carpenter	Carpenter is a registered trademark of CRS Holdings, LLC.
+CarTech	CarTech is a registered trademark of CRS Holdings, LLC.
+Castin	Castin is a registered trademark of AIM Metals & Alloys Inc.
+CCM Plus	CCM Plus is a registered trademark of CRS Holdings, LLC.
+CDGM	CDGM is a registered trademark of CDGM GLASS Co., Ltd.
+Celanex	Celanex is a registered trademark of Celanese International Corporation.
+Celanyl	Celanyl is a registered trademark of Celanese International Corporation.
+Celazole	Celazole is a registered trademark of PBI Performance Products, Inc.
+Celcon	Celcon is a registered trademark of CNA Holdings LLC.
+Celstran	Celstran is a registered trademark of CNA Holdings LLC.
+Ceram P	Ceram P is a trademark of Mitsubishi Chemical Advanced Materials Inc.
+Ceran	Ceran is a registered trademark of Schott AG.
+CHEMGLAZE	CHEMGLAZE is a registered trademark of LORD Corporation.
+Chrome core	Chrome core is a registered trademark of CRS Holdings, LLC.
+Chromel	Chromel is a registered trademark of Conceptech, Inc.
+Cirlex	Cirlex is a registered trademark of DuPont Electronics, Inc.
+CITGO	CITGO is a registered trademark of CITGO Petroleum Corporation.
+CleanStat	CleanStat is a trademark of Mitsubishi Chemical Advanced Materials Inc.
+CLEARCERAM	CLEARCERAM is a registered trademark of Kabushiki Kaisha Ohara TA Ohara Incorporated.
+CLTE Series	CLTE Series is a registered trademark of Rogers Corporation.
+CMSX-3	CMSX-3 is a registered trademark of Cannon-Muskegon Corporation.
+CMSX-4	CMSX-4 is a registered trademark of Cannon-Muskegon Corporation.
+CMSX-4 PLUS (SLS)	CMSX-4 PLUS (SLS) is a registered trademark of Cannon-Muskegon Corporation.
+CMSX-486	CMSX-486 is a registered trademark of Cannon-Muskegon Corporation.
+CMSX-6	CMSX-6 is a registered trademark of Cannon-Muskegon Corporation.
+CMSX-7	CMSX-7 is a registered trademark of Cannon-Muskegon Corporation.
+CMSX-8	CMSX-8 is a registered trademark of Cannon-Muskegon Corporation.
+COLMONOY	COLMONOY is a registered trademark of Wall Colmonoy Corporation.
+Consumet	Consumet is a registered trademark of CRS Holdings, LLC.
+CoolPoly	CoolPoly is a registered trademark of Ticona Polymers, Inc.
+COOLSPAN	COOLSPAN is a registered trademark of Rogers Corporation.
+CoolTherm	CoolTherm is a registered trademark of Lord Corporation.
+Corroplast	Corroplast is a registered trademark of Deutsche Edestahlwerke Specialty Steel GmbH & Co. KG.
+CR-39	CR-39 is a registered trademark of PPG Industries Ohio, Inc.
+Crastin	Crastin is a registered trademark of DuPont Polymers, Inc.
+Cronidur	Cronidur is a registered trademark of Energietechnik Essen GmbH.
+Cryodur	Cryodur is a registered trademark of Deutsche Edestahlwerke Specialty Steel GmbH & Co. KG.
+CTS	CTS is a registered trademark of CRS Holdings, LLC.
+CuClad	CuClad is a registered trademark of Rogers Corporation.
+Cupron	Cupron is a registered trademark of CRS Holdings, LLC.
+Cuprothal	Cuprothal is a registered trademark of Kanthal AB.
+Custom Age 625 Plus	Custom Age 625 Plus is a registered trademark of CRS Holdings, LLC.
+CYCOLAC	CYCOLAC is a registered trademark of SABIC Global Technologies B.V.
+CYROLITE	CYROLITE is a registered trademark of Roehm America LLC.
+D 263	D 263 is a registered trademark of Schott Aktiengesellschaft.
+DAC-MAGIC	DAC-MAGIC is a registered trademark of Hitachi Metals, Ltd.
+Dacron	Dacron is a registered trademark of INV Performance Surfaces, LLC.
+Datalloy	Datalloy is a registered trademark of Special Melted Products Limited.
+Decalin	Decalin is a registered trademark of Merck KGaA.
+Delrin	Delrinis a registered trademark of Delrin USA LLC.
+Demnum	Demnum is a registered trademark of Daikin Industries, LTD.
+DiClad	DiClad is a registered trademark of Rogers Corporation.
+DIEVAR	DIEVAR is a registered trademark of Uddeholms Aktiebolag Corporation.
+DI-MAX	DI-MAX is a registered trademark of Cleveland-Cliffs Steel Corporation.
+Docol	Docol is a registered trademark of SSAB Technology AB.
+DOW CORNING	DOW CORNING is a registered trademark of Dow Corning Corporation.
+DOWSIL	DOWSIL is a registered trademark of The Dow Chemical Company.
+DURAN	DURAN is a registered trademark of DWK Life Sciences GmbH.
+Duranickel	Duranickel is a registered trademark of Huntington Alloys Corporation.
+DURATRON	DURATRON is a registered trademark of Quadrant EPP USA, INC.
+Duriron	Duriron is a registered trademark of Flowserve Management Company.
+DUROBAX	DUROBAX is a registered trademark of Schott AG.
+DURODI	DURODI is a registered trademark of A. Finkl & Sons Co Corporation.
+Ebonite	Ebonite is a registered trademark of Cross Oil Refining & Marketing, Inc.
+ECCOBOND	ECCOBOND is a registered trademark of Henkel IP & Holding GmbH.
+Ecomid	Ecomid is a registered trademark of Celanese International Corporation.
+Elastollan	Elastollan is a registered trademark of BASF Polyurethanes GmbH.
+Elastopor	Elastopor is a registered trademark of BASF Polyurethanes GmbH.
+Elektron	Elektron is a registered trademark of Luxfer Group Limited.
+Elgiloy	Elgiloy is a registered trademark of Combined Metals of Chicago LLC.
+ELMAX	ELMAX is a registered trademark of Uddeholms Aktiebolag.
+Elvax	Elvax is a registered trademark of The Dow Chemical Company.
+Engelhard	Engelhard is a registered trademark of BASF Corporation.
+Ertacetal	Ertacetal is a trademark of Mitsubishi Chemical Advanced Materials Inc.
+Ertalon	Ertalon is a trademark of Mitsubishi Chemical Advanced Materials Inc.
+Ertalyte	Ertalyte is a registered trademark of Quadrant EPP Europe N.V.
+Evanohm	Evanohm is a registered trademark of CRS Holdings, LLC.
+EVASKY	EVASKY is a registered trademark of Bridgestone Corporation.
+EXTEM	EXTEM is a registered trademark of SHPP Global Technologies B.V.
+fastRise	fastRise is a registered trademark of AGC Inc.
+Felios	Felios is a registered trademark of Panasonic Corporation.
+Ferrium	Ferrium is a registered trademark of Questek Innovations LLC.
+Ferro-Titanit	Ferro-Titanit is a registered trademark of Deutsche Edestahlwerke GmbH.
+Fiberfrax	Fiberfrax is a registered trademark of Wilmington Trust.
+Finemet	Finemet is a registered trademark of Proterial, Ltd.
+Flextron	Flextron is a trademark of Mitsubishi Chemical Advanced Materials Inc
+Fluorosint	Fluorosint is a trademark of Mitsubishi Chemical Advanced Materials Inc
+FOAMGLAS	FOAMGLAS is a registered trademark of Owens Corning Intellectual Capital, LLC.
+Formadur	Formadur is a registered trademark of Deutsche Edelstahlwerke Specialty Steel GmbH & Co.
+Forprene	Forprene is a registered trademark of Celanese International Corporation.
+Fortron	Fortron is a registered trademark of Fortron Industries LLC.
+FOTURAN	FOTURAN is a registered trademark of Schott AG.
+Freon	Freon is a registered trademark of The Chemours Company FC, LLC.
+Frianyl	Frianyl is a registered trademark of Celanese Sales Germany GmbH.
+FX-XTRA	FX-XTRA is a registered A. Finkl & Sons Co. DBA Finkl Steel Corporation.
+Gadinia	Gadinia is a registered trademark of Shell Trademark Management B.V.
+Gadus	Gadus is a registered trademark of Shell Trademark Management B.V.
+Gall-tough	Gall-tough is a registered trademark of CRS Holdings, LLC.
+Garlock	Garlock is a registered trademark of Garlock Sealing Technologies LLC
+GHR	GHR is a registered trademark of Celanese Sales Germany GmbH
+GLIDCOP	GLIDCOP is a registered trademark of North American Hoganas High Alloys LLC.
+Glyptal	Glyptal is a registered trademark of NCP Coatings, LLC
+GUR	GUR is a registered trademark of Celanese Sales Germany GmbH
+Halar	Halar is a registered trademark of Solvay Specialty Polymers USA, LLC.
+Hardox	Hardox is a registered trademark of SSAB Technology AB.
+Hastelloy	Hastelloy is a registered trademark of Haynes International, Inc.
+Haynes	Haynes is a registered trademark of Haynes International, Inc.
+Hello3d	Hello3d is a registered trademark of Shenzhen Hello 3D Technology Co., Ltd.
+Hertel	Hertel is a registered trademark of MSC Services Corp.
+HIFLO	HIFLO is a registered trademark of Roehm America LLC.
+Hiperco	Hiperco is a registered trademark of CRS Holdings, LLC.
+HiStar	HiStar is a registered trademark of ArcelorMittal Belval & Differdange.
+Hostaform	Hostaform is a registered trademark of Hoescht GmbH
+HOSTALLOY	HOSTALLOY is a registered trademark of Hoescht GmbH
+Hoya	Hoya is a registered trademark of HOYA Corporation.
+HYBRID-BC1	HYBRID-BC1 is a registered trademark of Haynes International, Inc.
+Hyflon	Hyflon is a registered trademark of Solvay Specialty Polymers Italy S.P.A.
+Hypocore	Hypocore is a registered trademark of CRS Holdings, LLC.
+HYSOL	HYSOL is a registered trademark of Castrol Limited.
+Hytrel	Hytrel is a registered trademark of DuPont Polymers, Inc.
+ILLAX	ILLAX is a registered trademark of Schott Aktiengesellschaft.
+Impet	Impet is a registered trademark of CNA Holdings LLC.
+Incoloy	Incoloy is a registered trademark of Huntington Alloys Corporation.
+Inconel	Inconel is a registered trademark of Huntington Alloys Corporation.
+Incotherm	Incotherm is a registered trademark of Special Metals Corporation.
+INCO-WELD	INCO-WELD is a registered trademark of Huntington Alloys Corporation.
+Ingeo	Ingeo is a registered trademark of NatureWorks LLC.
+INKBIT	INKBIT is a registered trademark of Inkbit, LLC.
+Invar	Invar is a registered trademark of Aperan Alloys Imphy.
+IsoClad	IsoClad is a registered trademark of Rogers Corporation.
+Isola	Isola is a registered trademark of Isola USA Corp.
+I-Speed	I-Speed is a registered trademark of Isola USA Corp.
+I-Tera	I-Tera is a registered trademark of Isola USA Corp.
+Iupiace	Iupiace is a registered trademark of Mitsubishi Gas Chemical Company, Inc.
+Iupilon	Iupilon is a registered trademark of Mitsubishi Gas Chemical Company Inc.
+Iupital	Iupital is a registered trademark of Mitsubishi Gas Chemical Company, Inc.
+Ixef	Ixef is a registered trademark of Solvay.
+KALEX	KALEX is a registered trademark of Royal Adhesives and Sealants, LLC.
+Kalix	Kalix is a registered trademark of Solvay USA Inc.
+Kanthal	Kanthal is a registered trademark of SANDVIK Intellectual Property AB.
+Kaolite	Kaolite is a registered trademark of Thermal Ceramics Inc.
+Kappa	Kappa is a registered trademark of Rogers Corporation.
+Kapton	Kapton is a registered trademark of E. I. du Pont de Nemours and Company.
+Kennametal	Kennametal is a registered trademark of Kennametal Inc.
+KEPITAL	KEPITAL is a registered trademark of Korea Polyacetal Co., Ltd.
+KetaSpire	KetaSpire is a registered trademark of Solvay Corporation.
+Ketron	Ketron is a trademark of Mitsubishi Chemical Advanced Materials Inc
+Kevlar	Kevlar is a registered trademark of SP ASIA HOLDING, LLC
+Kodak	Kodak is a registered trademark of Eastman Kodak Company.
+Koolmu	Koolmu is a registered trademark of Spang & Company Corporation.
+Kurarity	Kurarity is a registered trademark of Kuraray Co., Ltd.
+Kydex	Kydex is a registered trademark of Sekisui Kydex, LLC
+Kynar	Kynar is a registered trademark of Arkema, Inc.
+Kynar Flex	Kynar Flex is a registered trademark of Arkema, Inc.
+Laprene	Laprene is a registered trademark of Celanese International Corporation.
+Leica	Leica is a registered trademark of Leica Microsystems IR GmbH.
+Lemalloy	Lemalloy is a registered trademark of Mitsubishi Engineering-Plastics Corporation.
+Lexan	Lexan is a registered trademark of SABIC Technologies B.V.
+LEXCM	LEXCM is a registered trademark of Panasonic Holdings Corporation.
+LITE CARLITE	LITE CARLITE is a registered trademark of Cleveland-Cliffs Steel Corporation.
+Loctite	Loctite is a registered trademark of Henkel AG & CO. KGAA
+LoPro	LoPro is a registered trademark of Rogers Corporation.
+LORD	LORD is a registered trademark of Lord Corporation.
+MACOR	MACOR is a registered trademark of Corning Incorporated.
+Magsimal	Magsimal is a registered trademark of Aluminium Rheinfelden GmbH.
+MAGTREX	MAGTREX is a registered trademark of Rogers Corporation.
+Makroblend	Makroblend is a registered trademark of Covestro Intellectual Property GmbH & Co. KG.
+Makrofol	Makrofol is a registered trademark of Covestro Intellectual Property GmbH & Co. KG.
+Makrolon	Makrolon is a registered trademark of Covestro Intellectual Property GmbH & Co. KG.
+Manganin	Manganin is a registered trademark of Isabellenhütte Heusler GmbH & Co. KG.
+MD	MD is a registered trademark of A. Finkl & Sons Co Corporation.
+MEGTRON	MEGTRON is a registered trademark of Panasonic Corporation.
+Meldin	Meldin is a registered trademark of Saint-Gobain Performance Plastics Corporation.
+MEMpax	MEMpax is a registered trademark of Schott AG.
+meteorwave	meteorwave is a registered trademark of AGC Nelco America, Inc.
+Metglas	Metglas is a registered trademark of Metglas, Inc.
+Micro-Melt	Micro-Melt is a registered trademark of CRS Holdings, LLC.
+Microsil	Microsil is a registered trademark of U.S Silica Company.
+Min-K	Min-K is a registered trademark of Morgan Advanced Materials PLC.
+Minlon	Minlon is a registered trademark of DuPont Polymers, Inc.
+Mobil	Mobil is a registered trademark of Exxon Mobil Corporation.
+Molypermalloy	Molypermalloy is a registered trademark of Marigold Works, LLC.
+Monel	Monel is a registered trademark of Huntington Alloys Corporation.
+Monofrax	Monofrax is a registered trademark of Monofrax Holding GmbH.
+MP159	MP159 is a registered trademark of SPS Technologies, Inc.
+MP35N	MP35N is a registered trademark of SPS Technologies, LLC.
+Multimet	Multimet is a registered trademark of Haynes International, Inc.
+MuMETAL	MuMETAL is a registered trademark of Magnetic Shield Corporation.
+Mylar	Mylar is a registered trademark of DuPont Teijin Films US.
+Nafion	Nafion is a registered trademark of The Chemours Company FC, LLC.
+NAS-21	NAS-21 is a registered trademark of INEOS Styrolution America LLC.
+Naturelle	Naturelle is a registered trademark of Shell Trademark Management B.V.
+Nextel	Nextel is a registered trademark of Mankiewicz Gebr. & Co.
+Nicoro	Nicoro is a registered trademark of Morgan Advanced Materials PLC.
+Nifethal	Nifethal is a registered trademark of Sandvik Intellectual Property AB.
+Nikon	Nikon is a registered trademark of Nikon Corporation.
+Nikrothal	Nikrothal is a registered trademark of Sandvik Intellectual Property AB.
+NILO	NILO is a registered trademark of Huntington Alloys Corporation.
+Nimonic	Nimonic is a registered trademark of Huntington Alloys Corporation.
+NI-SPAN-C	NI-SPAN-C is a registered trademark of Huntington Alloys Corporation.
+Nitronic	Nitronic is a registered trademark of Cleveland-Cliffs Steel Corporation.
+No. 1 JR	No. 1 JR is a registered trademark of CRS Holdings, LLC.
+NORYL	NORYL is a registered trademark of SHPP Global Technologies B.V.
+NORYL GTX	NORYL is a registered trademark of SHPP Global Technologies B.V.
+NORYL PPX	NORYL is a registered trademark of SHPP Global Technologies B.V.
+NOVADURAN	NOVADURAN is a registered trademark of Mitsubishi Engineering-Plastics Corporation.
+NOVAREX	NOVAREX is a registered trademark of Mitsubishi Chemical Corporation.
+NOVEC	NOVEC is a registered trademark of 3M Company.
+Nylatrack	Nylatrack is a trademark of Mitsubishi Chemical Advanced Materials Inc
+Nylatron	Nylatron is a registered trademark of Mitsubishi Chemical Advanced Materials Inc
+Nypel	Nypel is a registered trademark of Allied Chemical Corporation.
+Ohara	Ohara is a registered trademark of O'Hara Corporation.
+Ohmaloy	Ohmaloy is a regsitered trademark of ATI Properties LLC.
+Olympus	Olympus is a registered trademark of Olympus Corporation.
+Omnipro	Omnipro is a registered trademark of Ticona Polymers, Inc.
+Omnitech	Omnitech is a registered trademark of Ticona Polymers, Inc.
+Orgalloy	Orgalloy is a registered trademark of Arkema France.
+Parylene HT	Parylene HT is a registered trademark of Specialty Coating Systems, Inc.
+Pebax	Pebax is a registered trademark of Arkema France.
+Perspex	Perspex is a registered trademark of Perspex International Limited.
+Petra	Petra is a registered trademark of BASF SE.
+Philips	Philips is a registered trademark of Koninklijke Philips N.V.
+Pibiflex	Pibiflex is a registered trademark of Celanese International Corporation.
+Pibiter	Pibiter is a registered trademark of Celanese International Corporation.
+Pittsburgh	Pittsburgh is a registered trademark of PPG Architectural Finishes, Inc.
+PLEXIGLAS	PLEXIGLAS is a registered trademark of Trinseo Europe GmbH.
+Polifor	Polifor is a registered trademark of CNA Holdings LLC
+PremoMet	PremoMet is a registered trademark of CRS Holdings, LLC.
+PREPERM	PREPERM is a registered trademark of Avient Corporation.
+Press-X	Press-X is a registered trademark of A. Finkl & Sons Co. DBA Finkl Steel Corporation.
+Pro-Fax	Pro-Fax is a registered trademark of LyondellBasell Industries Holdings B.V.
+Proteus	Proteus is a trademark of Mitsubishi Chemical Advanced Materials Inc
+Proto-pasta	Proto-pasta is a registered trademark of Protoplant, Inc.
+Pyrex	Pyrex is a registered trademark of Corning Incorporated.
+Pyroceram	Pyroceram is a registered trademark of Corning Incorporated.
+Pyromet	Pyromet is a registered trademark of CRS Holdings, LLC.
+Pyrowear	Pyrowear is a registered trademark of CRS Holdings, LLC.
+QRO	QRO is a registered trademark of Uddeholms Aktiebolag.
+QUICKSILVER	QUICKSILVER is a registered trademark of Mitsubishi Chemical Advanced Materials.
+Radel	Radel is a registered trademark of Solvay Société Anonyme.
+Radix	Radix is a trademark of Rogers Corporation.
+Raney	Raney is a registered trademark of W.R. Grace & Co.
+RCH	RCH is a trademark of Mitsubishi Chemical Advanced Materials.
+Reny	Reny is a registered trademark of Mitsubishi Gas Chemical Company Inc.
+Rex 121	Rex 121 is a registered trademark of Crucible Materials Corporation.
+Rilsamid	Rilsamid is a registered trademark of Arkema France.
+Rilsan	Rilsan is a registered trademark of Arkema France.
+Riteflex	Riteflex is a registered trademark of CNA Holdings LLC.
+RNEW	RNEW is a registered trademark of Arkema France.
+RO3000	RO3000 is a registered trademark of Rogers Corporation.
+RO4000	RO4000 is a registered trademark of Rogers Corporation.
+RO4003C, RO4350B, RO4360G2, RO4450F, RO4533, RO4534, RO4535, RO4725XJR, RO4730G3, RO4830, RO4835, RO3003, RO3035, RO3006, RO3010, RO3203, RO3206, RO3210, RO1200, TC350, TC600, CLTE-AT, CLTE-MW, CLTE-P, CLTE-XT, AD250C, AD255C, AD300D, AD350A, AD1000	RO4003C, RO4350B, RO4360G2, RO4450F, RO4533, RO4534, RO4535, RO4725XJR, RO4730G3, RO4830, RO4835, RO3003, RO3035, RO3006, RO3010, RO3203, RO3206, RO3210, RO1200, TC350, TC600, CLTE-AT, CLTE-MW, CLTE-P, CLTE-XT, AD250C, AD255C, AD300D, AD350A, AD1000 are trademarks of Rogers Corporation.
+RT/DUROID	RT/DUROID is a registered trademark of Rogers Corporation.
+Rubitherm	Rubitherm is a registered trademark of Rubitherm Technologies GmbH.
+Rynite	Rynite is a registered trademark of DuPont Polymers, Inc.
+Ryton	Ryton is a registered trademark of Solvay SA.
+S-2 glass	S-2 glass is a registered trademark of AGY Holding Corp.
+Sabic	Sabic is a registered trademark of SABIC Global Technologies B.V.
+Sabital	Sabital is a registered trademark of Sabic Global Technologies B.V. 
+SAE	SAE is a registered trademark of SAE International
+SAF 2707 HD	SAF 2707 HD is a registered trademark of Alleima EMEA AB.
+Saint-Gobain	Saint-Gobain is a registered trademark of Saint-Gobain Société Anonyme.
+Sanalite	Sanalite is a registered trademark of Mitsubishi Chemical Advanced Materials AG.
+Sanicro	Sanicro is a registered trademark of Sandvik Intellectual Property AB.
+Scalmalloy	Scalmalloy is a registered trademark of APWorks GmbH.
+SCF 260	SCF 260 is a registered trademark of CRS Holdings, LLC.
+Schott	Schott is a registered trademark of Schott AG.
+Scimos	Scimos is a registered trademark of Saint-Gobain TM Kabushiki Kaisha.
+SEMITRON	SEMITRON is a registered trademark of Quadrant EPP USA, INC.
+Septon	Septon is a registered trademark of Kuraray Co., Ltd.
+Shell	Shell is a registered trademark of Shell Trademark Management B.V.
+ShelleX	ShelleX is a registered trademark of A. Finkl & Sons Co. DBA Finkl Steel Corporation.
+Sigma Aldrich	Sigma Aldrich is a registered trademark of Merck KGaA.
+Silafont	Silafont is a registered trademark of Aluminium Rheinfelden GmbH.
+SILASTIC	SILASTIC is a registered trademark of Dow Corning Corporation.
+SLD-MAGIC	SLD-MAGIC is a registered trademark of Hitachi Metals, Ltd.
+SlideX	SlideX is a registered trademark of CNA Holdings LLC.
+Solacryl	Solacryl is a registered trademark of PolyOne Designed Structures and Solutions LLC.
+Solef	Solef is a registered trademark of Solvay Corporation.
+SpeedWave	SpeedWave is a registered trademark of Rogers Corporation.
+SRM	SRM is a registered trademark of National Institute of Standards and Technology.
+Staballoy AG 17	Staballoy AG 17 is a registered trademark of Special Melted Products Limited.
+StaCool	StaCool is a registered trademark of Rogers Corporation.
+Starfire	Starfire is a registered trademark of Vitro Flat Glass LLC.
+Stellite	Stellite is a registered trademark of Kennametal Inc.
+Sterra	Sterra is a trademark of Mitsubishi Chemical Advanced Materials Inc.
+Stratasys	Stratasys is a registered trademark of Stratasys, Inc.
+Strenx	Strenx is a registered trademark of SSAB Technology AB.
+Stycast	Stycast is a registered trademark of Henkel AG & CO. KGaA.
+Sultron	Sultron is a trademark of Mitsubishi Chemical Advanced Materials Inc
+Superloy	Superloy is a registered trademark of Baker Hughes Incorporated.
+Supertherm	Supertherm is a registered trademark of Duroloy Technologies, Inc.
+SUPREMEX	SUPREMEX is a registered trademark of Materion Brush, Inc.
+Surlyn	Surlyn is a registered trademark of The Dow Chemical Company.
+SYLGARD	SYLGARD is a registered trademark of Dow Corning Corporation.
+Sylvania	Sylvania is a registered trademark of Osram Sylvania Inc.
+Tachyon	Tachyon is a registered trademark of Isola USA Corp.
+TACONIC	Taconic is a registered trademark of Tonoga, Inc.
+Talcoprene	Talcoprene is a registered trademark of Celanese International Corporation.
+Tata	Tata is a registered trademark of Tata Sons Private Limited.
+TC Series	TC Series is a registered trademark of Rogers Corporation.
+TCLAD	TCLAD is a registered trademark of TCLAD Inc.
+Tecamax	Tecamax is a registered trademark of Ensinger GmbH.
+Technomelt	Technomelt is a registered trademark of Henkel AG & Co. KGaA.
+Technyl	Technyl is a registered trademark of Rhone-Poulenc-Textile, Societe Anonyme.
+Techtron	Techtron is a registered trademark of Quadrant EPP USA, INC.
+Tecnoprene	Tecnoprene is a registered trademark of Celanese International Corporation.
+Tedlar	Tedlar is a registered trademark of DuPont Electronics, Inc.
+Teflon	Teflon is a registered trademark of The Chemours Company FC, LLC.
+Tefzel	Tefzel is a registered trademark of The Chemours Company FC, LLC.
+TegraCore	TegraCore is a regostered trademark of Solvay SA.
+Tellus	Tellus is a registered trademark of Shell Trademark Management B.V.
+Temper Tough	Temper Tough is a registered trademark of CRS Holdings, LLC.
+Temperature compensator 30	Temperature compensator 30 is a registered trademark of CRS Holdings, LLC.
+Tera	Tera is a registered trademark of Isola USA Corp.
+TEROSON	TEROSON is a registered trademark of Henkel AG & Co. KGaA.
+TerraGreen	TerraGreen is a registered trademark of Isola USA Corp.
+Thermak	Thermak is a registered trademark of Cleveland-Cliffs Steel Corporation.
+Therminol	Therminol is a registered trademark of Solutia Inc.
+Thermodur	Thermodur is a registered trademark of Deutsche Edestahlwerke Specialty Steel GmbH & Co. KG.
+Thermo-Span	Thermo-Span is a registered trademark of CRS Holdings, LLC.
+Thermx	Thermx is a registered trademark of Ticona LLC.
+Timetal	Timetal is a registered trademark of Titanium Metals Corporation.
+TIVAR	TIVAR is a trademark of Mitsubishi Chemical Advanced Materials Inc
+TMM	TMM is a registered trademark of Rogers Corporation.
+Toolox	Toolox is a registered trademark of SSAB Technology AB.
+TOPHET	TOPHET is a registered trademark of CRS Holdings, LLC.
+Torlon	Torlon is a registered trademark of Solvay Specialty Polymers USA, L.L.C.
+TRAN-COR	TRAN-COR is a registered trademark of Cleveland-Cliffs Steel Corporation.
+Tribaloy	Tribaloy is a registered trademark of Kennametal Inc.
+Tribocomp	Tribocomp is a registered trademark of Syensqo Specialty Polymers USA, LLC
+Tritan	Tritan is a registered trademark of Eastman Chemical Company.
+Udel	Udel is a registered trademark of Syensqo Specialty Polymers USA, LLC
+Udimet	Udimet is a registered trademark of Huntington Alloys Corporation.
+ULTEM	ULTEM is a registered trademark of SHPP Global Technologies B.V. 
+UltiMaker	UltiMaker is a registered trademark of 3D Bidco B.V.
+Ultimet	Ultimet is a registered trademark of Haynes International, Inc.
+Ultradur	Ultradur is a registered trademark of BASF SE.
+Ultraform	Ultraform is a registered trademark of BASF SE.
+Ultramid	Ultramid is a registered trademark of BASF SE.
+Ultrason	Ultrason is a registered trademark of BASF SE.
+UPILEX	UPILEX is a registered trademark of UBE Corporation.
+VACODUR	VACODUR is a registered trademark of Vacuumschmelze GmbH & Co. KG.
+VACOFLUX	VACOFLUX is a registered trademark of Vacuumschmelze GmbH & Co. KG.
+Vacovit	Vacovit is a registered trademark of Vacuumschmelze GmbH & Co. KG.
+VALOX	VALOX is a registered trademark of SABIC Global Technologies B.V.
+VANADIS	VANADIS is a registered trademark of Uddeholms Aktiebolag.
+Vandar	Vandar is a registered trademark of CNA Holdings LLC.
+Vaseline	Vaseline is a registered trademark of Conopco, Inc.
+Vectra	Vectra is a registered trademark of CNA Holdings LLC.
+Veradel	Veradel is a registered trademark of Solvay Société Anonyme.
+Vespel	Vespel is a registered trademark of DuPont Polymers, Inc.
+VICTREX	VICTREX is a registered trademark of Victrex Manufacturing Limited.
+Vitroperm	Vitroperm is a registered trademark of Vacuumschmelze GmbH & Co. KG.
+WavePro	WavePro is a registered trademark of Garlock Sealing Technologies LLC.
+WF-XTRA	WF-XTRA is a registered trademark of A. Finkl & Sons Co Corporation.
+XANTAR	XANTAR is a registered trademark of Mitsubishi Chemical Europe GmbH.
+Xencor	Xencor is a registered trademark of Solvay SA.
+XENOY	XENOY is a registered trademark of SABIC Global Technologies B.V.
+Xflux	Xflux is a registered trademark of Spang & Company Corporation.
+XT/DUROID	XT/DUROID is a registered trademark of Rogers Corporation.
+XtremeSpeed	XtremeSpeed is a registered trademark of Rogers Corporation.
+Xyron	Xyron is a registered trademark of Asahi Kasei KK.
+Zelux	Zelux is a registered trademark of Westlake Plastics Company.
+Zenite	Zenite is a registered trademark of Ticona LLC.
+Zeonex	Zeonex is a registered trademark of Zeon Corporation.
+Zerodur	Zerodur is a registered trademark of Schott AG.
+Zytel	Zytel is a registered trademark of DuPont Polymers, Inc.
+
+
+Trademark Attribution
+
+3Dconnexion	3Dconnexion is a registered trademark of its owner.
+Adobe	Adobe is either a registered trademark or trademark of Adobe Systems Incorporated in the United States and/or other countries.
+Acrobat	Acrobat is either a registered trademark or trademark of Adobe Systems Incorporated in the United States and/or other countries.
+Amazon	Amazon is a trademark of Amazon.com, Inc. or its affiliates.
+Amazon EC2	Amazon Web Services, the “Powered by Amazon Web Services” logo, and Amazon EC2 are trademarks of Amazon.com, Inc. or its affiliates in the United States and/or other countries.
+Amazon Elastic Compute Cloud	Amazon Web Services, the “Powered by Amazon Web Services” logo, and Amazon Elastic Compute Cloud are trademarks of Amazon.com, Inc. or its affiliates in the United States and/or other countries.
+Amazon S3	Amazon Web Services, the “Powered by Amazon Web Services” logo, and Amazon S3 are trademarks of Amazon.com, Inc. or its affiliates in the United States and/or other countries.
+Amazon Virtual Private Cloud	Amazon Web Services, the “Powered by Amazon Web Services” logo, and Amazon Virtual Private Cloud are trademarks of Amazon.com, Inc. or its affiliates in the United States and/or other countries.
+Amazon Web Services	Amazon Web Services, and the “Powered by Amazon Web Services” logo, are trademarks of Amazon.com, Inc. or its affiliates in the United States and/or other countries.
+AMD	AMD is a registered trademark of Advanced Micro Devices, Inc.
+AMD Athlon	AMD Athlon is a trademark of Advanced Micro Devices, Inc.
+AMD Catalyst	AMD Catalyst is a trademark of Advanced Micro Devices, Inc.
+AMD Firepro	AMD Firepro is a trademark of Advanced Micro Devices, Inc.
+AMD Radeon	AMD Radeon is a trademark of Advanced Micro Devices, Inc.
+Android	Android is a trademark of Google LLC.
+Apple	Apple is a trademark of Apple Inc., registered in the U.S. and other countries.
+App Store	App Store is a trademark of Apple Inc., registered in the U.S. and other countries.
+ASHRAE	ASHRAE is a registered trademark of the American Society of Heating, Refrigerating and Air-Conditioning Engineers, Inc.
+Athlon	Athlon is a registered trademarks of Advanced Micro Devices, Inc.
+AutoCAD	Autodesk, the Autodesk logo, and AutoCAD are registered trademarks or trademarks of Autodesk, Inc., and/or its subsidiaries and/or affiliates in the USA and/or other countries.
+Autodesk	Autodesk, and the Autodesk logo are registered trademarks or trademarks of Autodesk, Inc., and/or its subsidiaries and/or affiliates in the USA and/or other countries.
+AWS	Amazon Web Services, the “Powered by Amazon Web Services” logo, and AWS are trademarks of Amazon.com, Inc. or its affiliates in the United States and/or other countries.
+AWS CloudFormation	Amazon Web Services, the “Powered by Amazon Web Services” logo, and AWS CloudFormation are trademarks of Amazon.com, Inc. or its affiliates in the United States and/or other countries.
+CATIA	CATIA is a registered trademark of Dassault Systèmes or its subsidiaries in the US and/or other countries.
+ChatGPT	ChatGPT is a trademark of OpenAI, Inc.
+CHEMKIN	CHEMKIN is a registered trademark of ANSYS, Inc. in the United States and other countries.
+Chrome	Chrome is a trademark of Google LLC.
+Control System Toolbox	Control System Toolbox is a trademark of The MathWorks, Inc.
+CPU 24/7	CPU 24/7 is a registered tradename of CPU 24/7 GmbH.
+CPU 24/7 Logo	The CPU 24/7 logo is a registered trademark of CPU 24/7 GmbH.
+Creo	PTC and Creo are trademarks or registered trademarks of PTC Inc. or its subsidiaries in the U.S. and in other countries.
+CUDA	CUDA is a trademark and/or registered trademark of NVIDIA Corporation in the U.S. and/or other countries.
+CUDA-X	CUDA-X is a trademark and/or registered trademark of NVIDIA Corporation in the U.S. and/or other countries.
+Debian	Debian is a registered trademark of trademark of Software in the Public Interest, Inc. in the United States.
+Dell	Dell Technologies, Dell, EMC, Dell EMC, and other trademarks are trademarks of Dell Inc. or its subsidiaries.
+DirectX	Microsoft and DirectX are trademarks of the Microsoft group of companies.
+DXF	Autodesk, the Autodesk logo, and DXF are registered trademarks or trademarks of Autodesk, Inc., and/or its subsidiaries and/or affiliates in the USA and/or other countries.
+Enterprise Linux	Enterprise Linux is a trademark or registered trademark of Linus Torvalds in the U.S. and other countries.
+Excel	Microsoft and Excel are trademarks of the Microsoft group of companies.
+Firefox	Firefox is a registered trademark of the Mozilla Foundation.
+Flash	Adobe, Flash, and the Flash logo are either registered trademarks or trademarks of Adobe Systems Incorporated in the United States and/or other countries.
+Flexnet	Flexnet is a registered trademark of Flexera Software LLC.
+Fujitsu	Fujitsu is a trademark or registered trademark of Fujitsu Limited in the United States and other countries.
+GeForce	GeForce is a trademark and/or registered trademark of NVIDIA Corporation in the U.S. and/or other countries.
+glTF	glTF and the glTF logo are trademarks of the Khronos Group Inc
+Google Chrome	Google Chrome is a trademark of Google LLC.
+Google Play	Google Play is a trademark of Google LLC.
+GoToMeeting	GoToMeeting is a registered trademark of Citrix Systems, Inc.
+Grid Engine	Grid Engine is a registered trademark of Univa Corporation.
+HP	HP is a registered trademark of Hewlett-Packard Company.
+IBM	IBM is a registered trademark of International Business Machines Corporation.
+Intel	Intel is a trademark of Intel Corporation in the U.S. and/or other countries.
+Internet Explorer	Microsoft and Internet Explorer are trademarks of the Microsoft group of companies.
+Inventor	Autodesk, the Autodesk logo, and Inventor are registered trademarks or trademarks of Autodesk, Inc., and/or its subsidiaries and/or affiliates in the USA and/or other countries.
+Java	Oracle and Java are registered trademarks of Oracle and/or its affiliates.
+JMatPro	JMatPro is a registered trademark of Sente Software Ltd.
+Lenovo	Lenovo is a trademark of Lenovo in the United States, other countries, or both.
+Lenovo logo	The Lenovo logo is a trademark of Lenovo in the United States, other countries, or both.
+Linux	Linux is a registered trademark of Linus Torvalds.
+Linux Standard Base	Linux Standard Base is a trademark or registered trademark of Linus Torvalds in the U.S. and other countries.
+LSF	LSF is a registered trademark of International Business Machines Corporation.
+Mac	Mac is a trademark of Apple Inc., registered in the U.S. and other countries.
+Mac OS	Mac OS is a trademark of Apple Inc., registered in the U.S. and other countries.
+macOS	macOS is a trademark of Apple Inc.
+Macintosh	Macintosh is a trademark of Apple Inc., registered in the U.S. and other countries.
+Malagah Creations	Malagah Creations and the Malagah Creations logo are trademarks or registered trademarks of Layla S. Mayboudi in the U.S. and/or other countries.
+MCalibration	MCalibration is a registered trademark of PolymerFEM, LLC.
+MATLAB	MATLAB is a registered trademark of The MathWorks, Inc.
+Microsoft	Microsoft is a trademark of the Microsoft group of companies.
+Microsoft Edge	Microsoft and Microsoft Edge are trademarks of the Microsoft group of companies.
+Microway	Microway is a registered trademark of Microway, Inc.
+Microway Logo	The Microway Logo is a trademark of Microway, Inc.
+Mimics	Mimics is a registered trademark of Materialise.
+NASTRAN	NASTRAN is a registered trademark of NASA.
+Nemotron	Nemotron is a trademark and/or registered trademark of NVIDIA Corporation in the U.S. and/or other countries.
+NIMBIX Logo	The NIMBIX logo is a trademark of Nimbix, Inc.
+NVIDIA	NVIDIA is a trademark and/or registered trademark of NVIDIA Corporation in the U.S. and/or other countries.
+NX	NX is a trademark or registered trademark of Siemens Product Lifecycle Management Software Inc. or its subsidiaries in the United States and in other countries.
+OpenGL	OpenGL is a trademark or registered trademark of Silicon Graphics, Inc. in the United States and/or other countries worldwide.
+OpenJDK	OpenJDK is a trademark or registered trademark of Oracle and/or its affiliates.
+OpenSUSE	OpenSUSE is a registered trademark of SUSE LLC.
+Oracle	Oracle and Java are registered trademarks of Oracle and/or its affiliates.
+OS X	OS X is a trademark of Apple Inc., registered in the U.S. and other countries.
+Parasolid	Parasolid is a trademark or registered trademark of Siemens Product Lifecycle Management Software Inc. or its subsidiaries in the United States and in other countries.
+Pentium	Pentium is a trademark of Intel Corporation in the U.S. and/or other countries.
+PolyUMod	PolyUMod is a registered trademark of PolymerFEM, LLC.
+PowerPoint	Microsoft and Powerpoint are trademarks of the Microsoft group of companies.
+PREPERM	PREPERM is a trademark of Avient Corporation.
+Pro/ENGINEER	PTC and Pro/ENGINEER are trademarks or registered trademarks of PTC Inc. or its subsidiaries in the U.S. and in other countries.
+Quadro	Quadro is a trademark and/or registered trademark of NVIDIA Corporation in the U.S. and/or other countries.
+Red Hat	Red Hat is a registered trademark of Red Hat, Inc.
+Red Hat Enterprise Linux	Red Hat Enterprise Linux is a registered trademark of Red Hat, Inc.
+Rescale	Rescale and the Rescale logo are trademarks of Rescale, Inc. in the United States and/or other countries.
+Rescale Platform	Rescale Platform and the Rescale logo are trademarks of Rescale, Inc. in the United States and/or other countries.
+Rescale Simulation Platform	Rescale Simulation Platform and the Rescale logo are trademarks of Rescale, Inc. in the United States and/or other countries.
+Revit	Autodesk, the Autodesk logo, and Revit are registered trademarks or trademarks of Autodesk, Inc., and/or its subsidiaries and/or affiliates in the USA and/or other countries.
+Rocky Linux	Rocky Linux is a trademark of Rocky Enterprise Software Foundation.
+RTX	RTX is a trademark and/or registered trademark of NVIDIA Corporation in the U.S. and/or other countries.
+Safari	Safari is a trademark of Apple Inc., registered in the U.S. and other countries.
+SAT	SAT is a registered trademark of Spatial Corporation.
+ScaleX	ScaleX and the Rescale logo are trademarks of Rescale, Inc. in the United States and/or other countries.
+ScaleX Enterprise	ScaleX Enterprise and the Rescale logo are trademarks of Rescale, Inc. in the United States and/or other countries.
+ScaleX Developer	ScaleX Developer, and the Rescale logo are trademarks of Rescale, Inc. in the United States and/or other countries.
+ScaleX Pro	ScaleX Pro and the Rescale logo are trademarks of Rescale, Inc. in the United States and/or other countries.
+Simulink	Simulink is a registered trademark of The MathWorks, Inc.
+SLURM	SLURM is a registered trademark of SchedMD LLC.
+Solid Edge	Solid Edge is a trademark or registered trademark of Siemens Product Lifecycle Management Software Inc. or its subsidiaries in the United States and in other countries.
+SOLIDWORKS	SOLIDWORKS is a registered trademark of Dassault Systèmes SolidWorks Corp.
+SpaceMouse	SpaceMouse is a registered trademark of its owner.
+Supermicro	Supermicro is a trademark or registered trademark of Super Micro Computer, Inc. or its subsidiaries in the United States and other countries.
+SUSE	SUSE is a registered trademark of SUSE IP Development Limited or its subsidiaries or affiliates.
+ThinkPad	ThinkPad is a trademark of Lenovo in the United States, other countries, or both.
+ThinkStation	ThinkStation is a trademark of Lenovo in the United States, other countries, or both.
+UberCloud	UberCloud is a trademark of TheUberCloud, Inc.
+Ubuntu	Ubuntu is a registered trademark of Canonical Ltd.
+Velocity Series	Velocity Series is a trademark or registered trademark of Siemens Product Lifecycle Management Software Inc. or its subsidiaries in the United States and in other countries.
+Visual Basic	Microsoft and Visual Basic are trademarks of the Microsoft group of companies.
+Visual Studio	Microsoft and Visual Studio are trademarks of the Microsoft group of companies.
+WhisperStation	WhisperStation is a trademark of Microway, Inc.
+Windows	Microsoft, and Windows are trademarks of the Microsoft group of companies.
+Windows Server	Microsoft and Windows Server are trademarks of the Microsoft group of companies.
+
 # Security Acknowledgments
 
 No security vulnerabilities have been reported for this repository as of v1.0.0.
