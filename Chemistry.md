@@ -1,5 +1,48 @@
 # Multi-Physics Document — Lithium-Ion Battery System
 
+Applying Innovis
+
+| Section | Laptop | Smartphone | Notes |
+|---------|:------:|:----------:|-------|
+| **1. Electrochemistry** | ✅ | ✅ | Both use Li-ion / Li-Po cells; Nernst, Butler-Volmer, Thevenin model apply directly |
+| **2.1 Joule Heating** | ✅ | ✅ | $I^2R$ loss in cells + power delivery path |
+| **2.2 Fourier Conduction** | ✅ | ✅ | Phone: through-graphite/copper sheet to chassis; Laptop: through cell → heat pipe → fan |
+| **2.3 Transient Heat Eq.** | ✅ | ✅ | Phone: 1D/2D (thin slab); Laptop: 3D (volumetric pack) |
+| **2.4 Newton Cooling** | ✅ | ⚠️ | Laptop: forced convection (fan, $h$ = 25–250); Phone: **natural** convection + radiation ($h$ = 5–25) |
+| **2.5 Arrhenius** | ✅ | ✅ | $R_{\text{int}}(T)$ affects both; phone more sensitive (smaller thermal mass) |
+| **2.6 Thermal Runaway** | ✅ | ⚠️ | Laptop: multi-cell pack (propagation risk); Phone: single cell (containment by frame) |
+| **2.7 Biot Number** | ✅ | ✅ | Phone: $Bi \approx 0.01$ (lumped); Laptop pack: $Bi \approx 0.1$ (borderline) |
+| **3.1 Hooke's Law** | ✅ | ⚠️ | Laptop: Al/Mg frame stress; Phone: glass + frame (less battery-specific) |
+| **3.2 Thermal Stress (CTE)** | ✅ | ✅ | Phone: battery vs glass back vs Al frame (critical); Laptop: cell vs Al tray |
+| **3.3 Von Mises** | ✅ | ⚠️ | Laptop: pack under mechanical load (hinge, drop); Phone: less |
+| **3.4 Fatigue (Basquin)** | ✅ | ⚠️ | Laptop: hinge + pack bracket cycles; Phone: less cyclic loading |
+| **3.5 Swelling Pressure** | ✅ | ✅ | **Critical for phones** — swelling pushes glass back (bulge); Laptop: less visible |
+| **3.6 Euler Buckling** | ⚠️ | ❌ | Laptop: cell-to-cell spacers; Phone: N/A (single cell, no spacers) |
+| **4.1 Faraday / Inductor** | ✅ | ✅ | BMS inductors, charging coil (Qi wireless in both) |
+| **4.2 Skin Effect** | ✅ | ✅ | High-frequency switching in charger ICs (both) |
+| **4.3 EMI Shielding** | ✅ | ✅ | Phone: **more critical** (antennas close to BMS); Laptop: metal chassis helps |
+| **4.4 Shunt (Manganin)** | ✅ | ⚠️ | Laptop: discrete shunt in BMS; Phone: often integrated in PMIC (on-die sense) |
+| **4.5 PCB Trace Inductance** | ✅ | ✅ | Both; phone: more critical (tighter layout, higher $f_{sw}$) |
+| **5.1 Navier-Stokes** | ✅ | ❌ | Laptop: fan-driven airflow; Phone: **no forced fluid flow** (passive only) |
+| **5.2 Reynolds** | ✅ | ❌ | Laptop: $Re$ = 1000–10,000 (fan duct); Phone: N/A |
+| **5.3 Nusselt** | ✅ | ⚠️ | Laptop: forced convection $Nu$ = 50–500; Phone: natural convection $Nu$ ≈ 1–5 |
+| **5.4 Darcy-Weisbach** | ✅ | ❌ | Laptop: pressure drop in fan duct; Phone: N/A |
+| **5.5 Dielectric Fluid** | ⚠️ | ❌ | Laptop: some use liquid cooling (gaming); Phone: N/A (too small) |
+| **6.1 SEI Growth** | ✅ | ✅ | Identical chemistry; phone ages faster (higher $T_{\text{avg}}$ due to small thermal mass) |
+| **6.2 Li Plating** | ✅ | ✅ | Phone: more prone (higher C-rate in small volume, faster charging) |
+| **6.3 Calendar Aging** | ✅ | ✅ | Phone: higher $T$ → faster $\tau_{\text{cal}}$ decay |
+| **6.4 Cycle Aging** | ✅ | ✅ | Phone: more cycles/year (daily full charge/discharge) |
+| **6.5 Combined Aging** | ✅ | ✅ | Both; phone typically hits 80% in ~2 years vs laptop ~3–4 years |
+| **7.1 Total Energy (Wh)** | ✅ | ✅ | Laptop: 40–100 Wh; Phone: 10–25 Wh |
+| **7.2 Round-Trip Efficiency** | ✅ | ✅ | 88–96% (same chemistry) |
+| **7.3 Power Density** | ✅ | ✅ | Phone: higher W/kg (small cell, high peak current for 5G/charging) |
+| **7.4 Energy Density** | ✅ | ✅ | Same chemistry table applies |
+| **8. Coupled System** | ✅ | ✅ | Laptop: full 6-physics; Phone: simplified (electro + thermal + structural only) |
+| **9. Numerical (COMSOL)** | ✅ | ✅ | Laptop: 3D FEM (thermal + structural + fluid); Phone: 2D/3D thermal + structural (no fluid) |
+| **10. Dimensionless Numbers** | ✅ | ⚠️ | Laptop: all 9 apply; Phone: skip $Re$, $Pe$ (no flow); keep $Bi$, $Fo$, $Nu$, $Pr$, $Da$, $\delta$ |
+
+_____________________________________________________________________
+
 ## 1. Electrochemistry
 
 ### 1.1 Nernst Equation (Open-Circuit Voltage)
