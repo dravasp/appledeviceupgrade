@@ -29,9 +29,12 @@ Press Releases -
 ```
 
 ## Hall of Fame - World's Leading Supply-Chain
-Reference Specifications and Quantification in Industry-leading Vendorship [Chemistry.md](Chemistry.md).   
-```
+Reference Specifications and Quantification in Industry-leading Vendorship [Chemistry.md](Chemistry.md).
 
+<img width="3072" height="2048" alt="martin-er-iT6JxuLLV54-unsplash" src="https://github.com/user-attachments/assets/e7d0aaa3-c86d-4333-abb0-a454963f0d6f" />
+
+
+```
 | Rank | Buyer | Materials Procured (from this list) |
 |------|-------|-------------------------------------|
 | 1 | **CATL** | Kapton, Kevlar, Kynar, SUPREMEX, Cuprothal, Inconel, Monel, VICTREX, Torlon, Ixef, Ryton, Araldite, Loctite, SYLGARD, Magsimal, Invar, Parylene HT, Teflon, Tedlar, Mylar, Microsil, Kaolite, NOVEC, Xflux, NORYL, ULTEM, Crastin, Delrin, Zytel, Manganin, Finemet, Metglas, RO3000/RO4000, Tachyon, MEGTRON, Hardox, 420M, Stellite, DAC-MAGIC, DIEVAR, DURAN, MACOR, Leica, Nikon |
@@ -44,7 +47,6 @@ Reference Specifications and Quantification in Industry-leading Vendorship [Chem
 | 8 | **AESC / Toyota** | Kapton, Nafion, Kynar, SUPREMEX, Cuprothal, Inconel, Monel, VICTREX, Torlon, Ixef, Ryton, Araldite, Loctite, SYLGARD, Magsimal, Invar, Parylene HT, Teflon, Tedlar, Mylar, NORYL, ULTEM, Crastin, Delrin, Zytel, Manganin, Finemet, Metglas |
 | 9 | **BMS Chip OEMs** (TI, NXP, Infineon, ST, Renesas) | Manganin, Evanohm, Finemet, Metglas, MuMETAL, Arnon, TACONIC, RO3000/RO4000, RT/XT/DUROID, Tachyon, Astra, I-Speed, I-Tera, MEGTRON, BETAMATE, meteorwave, Kappa, LoPro, COOLSPAN, SpeedWave, StaCool, XtremeSpeed, TC, TMM, AD Series, CLTE, CuClad, DiClad, IsoClad |
 | 10 | **Aerospace/Defense** (Safran, Collins, GE, RTX, Boeing, Airbus, Northrop, L3Harris) | AlBeMet, Elektron, Inconel, Nimonic, Elgiloy, VACODUR, Vitroperm, SAF 2707 HD, Scalmalloy, Kapton, Kevlar, Vespel, Parylene HT, NOVEC, Nafion, Raney, Stellite, Tribaloy, DAC-MAGIC, SLD-MAGIC, DIEVAR, ELMAX, DURAN, MACOR, Zerodur, Hoya, Ohara |
-
 
 # Battery Cell Materials
 
@@ -68,7 +70,11 @@ Reference Specifications and Quantification in Industry-leading Vendorship [Chem
 | **Hastelloy / Haynes / Ultimet** | Haynes International | High-temp battery R&D (Argonne, PNNL); aerospace cell OEMs |
 | **VACODUR / Vitroperm** | Vacuumschmelze | Aerospace/defense battery OEMs (Safran, RTX, L3Harris) |
 | **SAF 2707 HD** | Alleima | Aerospace/defense battery OEMs (Boeing, Airbus, Northrop) |
+```
 
+<img width="4032" height="3024" alt="ryan-quintal-5woBJ0f2mkI-unsplash" src="https://github.com/user-attachments/assets/492fbce6-9a77-4a46-8070-bfb5ed20dd56" />
+
+```
 # Separator / Wrapping / Insulation
 
 | Material | Trademark Owner | Procurement Buyers |
@@ -120,7 +126,11 @@ Reference Specifications and Quantification in Industry-leading Vendorship [Chem
 | **meteorwave** | AGC Nelco | TTM, Unimicron (BMS PCB) |
 | **Kappa / LoPro / COOLSPAN / SpeedWave / StaCool / XtremeSpeed / TC / TMM / AD Series / CLTE** | Rogers | RF/BMS PCB OEMs (TTM, Unimicron, Ibiden, AT&S) |
 | **CuClad / DiClad / IsoClad** | Rogers | PCB OEMs (copper-clad laminate) |
+```
 
+<img width="6000" height="4000" alt="neeqolah-creative-works-tbnLf3o9JOo-unsplash" src="https://github.com/user-attachments/assets/875f3d22-8269-4499-896a-80a9b7fc657a" />
+
+```
 # Structural / Housing / Adhesives
 
 | Material | Trademark Owner | Procurement Buyers |
@@ -167,7 +177,11 @@ Reference Specifications and Quantification in Industry-leading Vendorship [Chem
 | **Tribocomp** | Syensqo | BMS connectors |
 | **Sanalite / Acetron / Altron / Borotron / CleanStat / Ceram P / Ertacetal / Ertalon / Fluorosint / Flextron / Ketron / Nylatrack / Nylatron / Proteus / QUICKSILVER / RCH / Sterra / Sultron / TIVAR** | Mitsubishi Chemical | Various (BMS, electrode, thermal) |
 | **NOVADURAN / Lemalloy** | Mitsubishi Engineering-Plastics | BMS connectors |
+```
 
+<img width="7680" height="4320" alt="rohit-choudhari-sC2Twgvu3lg-unsplash" src="https://github.com/user-attachments/assets/1d32b5c5-c83e-4a54-b1d1-f13f9707ded5" />
+
+```
 # Thermal Management / Cooling
 
 | Material | Trademark Owner | Procurement Buyers |
@@ -180,7 +194,11 @@ Reference Specifications and Quantification in Industry-leading Vendorship [Chem
 | **Xflux / Koolmu** | Spang & Co | CATL, BYD, Tesla (thermal interface material) |
 | **CoolTherm** | Lord | CATL, BYD (thermal management) |
 | **LORD** | Lord | CATL, BYD (vibration + thermal) |
+```
 
+<img width="3840" height="2160" alt="rohit-choudhari-Bt1dHL5EZOM-unsplash" src="https://github.com/user-attachments/assets/1df80175-4c83-45f1-9a40-efb9c50d491f" />
+
+```
 # Adhesives / Sealants / Coatings
 
 | Material | Trademark Owner | Procurement Buyers |
@@ -198,7 +216,11 @@ Reference Specifications and Quantification in Industry-leading Vendorship [Chem
 | **DOWSIL** (silicone) | Dow | CATL, BYD (sealing) |
 | **KALEX** (adhesive) | Royal Adhesives | Battery pack assemblers |
 | **CHEMGLAZE** | Lord | Battery pack assemblers |
+```
 
+<img width="6048" height="4024" alt="chuttersnap-8xMPxkEPYyk-unsplash" src="https://github.com/user-attachments/assets/2c0002de-62af-4091-983c-3a8b3f52ca4d" />
+
+```
 # Steel / Structural (Pack Level)
 
 | Material | Trademark Owner | Procurement Buyers |
@@ -248,7 +270,11 @@ Reference Specifications and Quantification in Industry-leading Vendorship [Chem
 | **Monofrax** | Monofrax Holding | Battery separator OEMs |
 | **Fiberfrax** | Wilmington Trust | Battery separator OEMs |
 | **Nextel** | Mankiewicz | Battery separator OEMs |
+```
 
+<img width="3840" height="2160" alt="brecht-corbeel-uPuZEECQzbo-unsplash" src="https://github.com/user-attachments/assets/807757f9-c041-456f-be5d-c4472da3629a" />
+
+```
 # Lubricants / Fluids
 
 | Material | Trademark Owner | Procurement Buyers |
@@ -260,6 +286,7 @@ Reference Specifications and Quantification in Industry-leading Vendorship [Chem
 | **Ebonite** | Cross Oil Refining | Industrial battery OEMs |
 | **Vaseline** | Conopco | Battery testing labs |
 | **Decalin** | Merck | Battery R&D labs |
+```
 
 # Optical / Measurement (R&D)
 
@@ -269,7 +296,10 @@ Reference Specifications and Quantification in Industry-leading Vendorship [Chem
 | **Nikon** | Nikon | Battery R&D labs (microscopy) |
 | **Olympus** | Olympus | Battery R&D labs (microscopy) |
 | **Cargille** | Cargille-Sacher | Battery R&D labs (refractive index matching) |
+```
+<img width="5616" height="3744" alt="alexander-grey-ooxMySOfRRU-unsplash" src="https://github.com/user-attachments/assets/8496df1e-2cf0-4a31-b903-60634936baf9" />
 
+```
 # 3D Printing / Additive Manufacturing
 
 | Material | Trademark Owner | Procurement Buyers |
