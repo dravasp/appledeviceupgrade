@@ -1,0 +1,24 @@
+# Auto-detect text
+* text=auto
+
+# Source
+*.md    text eol=lf
+*.csv   text eol=lf
+*.json  text eol=lf
+*.yml   text eol=lf
+*.cff   text eol=lf
+
+# Config
+.editorconfig    text eol=lf
+.gitattributes   text eol=lf
+.gitignore       text eol=lf
+.citation-allowlist text eol=lf
+
+# Docs
+*.txt    text eol=lf
+*.md     text eol=lf
+
+# Binary
+*.png    binary
+*.jpg    binary
+*.pdf    binary   
