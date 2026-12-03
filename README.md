@@ -1,6 +1,7 @@
 The guide serves as a reference to ship customized (Right-to-Upgrade) Apple-proprietary silicon out of the box via Genuine ODM Apple.com Purchase.
 Altering a Used or Refurbished device does not implode cell-count or service hours spent on the device by an existing owner.
 
+```
 Supply to Apple, Inc. - [Trademark and Intellectual Patent](SUPPLIER.MD) or Apple’s Code and Responsible Sourcing Standard and other 3TG mineral requirements.
 
 Press Releases - 
@@ -22,6 +23,8 @@ Press Releases -
 
 - Apple increases U.S. commitment to $600 billion, announces ambitious program
 - August 6, 2025
+
+```
 
 Select from the Tier-1 buyer list below
 
