@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "MacBook Battery Service Specifications (M2–M5, 2022–2026)"
+type: dataset
+authors:
+url: "https://github.com/dravasp/appledeviceupgrade"
+license: MIT
+keywords:
+  - MacBook
+  - battery
+  - service
+  - connector
+  - adhesive
+  - ZIF
+  - FFC
+  - Apple   
