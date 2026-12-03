@@ -1,0 +1,11 @@
+# Default owner for all files
+*                   @Planetcliq
+
+# Data files
+/data/              @dravasp
+
+# Docs
+/docs/              @brave
+
+# Config
+.github/            @dravasp   
