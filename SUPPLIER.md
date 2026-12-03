@@ -1,10 +1,12 @@
-Battery Chemistry Materials — COMSOL Database (World-Leading / Top-Grade)
+# Battery Chemistry Materials — COMSOL Database (World-Leading / Top-Grade)
 
-Events in Focus (COMSOL Conference 2026 Bengaluru | December 3–4)
+```
+# Events in Focus (COMSOL Conference 2026 Bengaluru | December 3–4)
 https://www.comsol.com/conference/program/bengaluru
 
 Connecting the Minds Behind Innovation
 The COMSOL Conference provides a space for technical teams and entrepreneurs to meet in person, exchange ideas, and learn from each other. 
+```
 
 | Material | Trademark Owner | Battery Application | Grade |
 |----------|----------------|---------------------|-------|
@@ -61,3 +63,4 @@ Summary by Battery Subsystem
 | **Structural / Housing** | Inconel, Monel, Nimonic, Elgiloy, Invar, VICTREX, Torlon, Ixef, Ryton |
 | **Tooling / Manufacturing** | Stellite, Tribaloy, Elgiloy |
 | **Seals / Gaskets / Insulation** | Vespel, Parylene HT, Teflon |
+
