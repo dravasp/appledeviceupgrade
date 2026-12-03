@@ -29,7 +29,7 @@ Press Releases -
 ```
 
 ## Hall of Fame - World's Leading Supply-Chain
-Reference Specifications and Quantification in Industry-leading Vendorship [Chemistry.md](CHEMISTRY.MD)
+Reference Specifications and Quantification in Industry-leading Vendorship [Chemistry.md](Chemistry.md).   
 ```
 
 | Rank | Buyer | Materials Procured (from this list) |
