@@ -1,0 +1,38 @@
+MacBook Battery Service Specifications
+Copyright (c) 2026 Dravasp Shroff
+
+This dataset contains service specifications derived from publicly available
+teardown documentation (Apple service manuals).
+
+Apple, MacBook, MacBook Pro, and MacBook Air are trademarks of Apple Inc.
+This project is not affiliated with or endorsed by Apple Inc.   
+
+# Security Acknowledgments
+
+No security vulnerabilities have been reported for this repository as of v1.0.0.
+
+If you discover a vulnerability, please report it via [SECURITY.md](SECURITY.md).   
+
+# Security Policy
+
+## Reporting a Vulnerability
+
+Do NOT report security vulnerabilities through public GitHub issues.
+
+Email: security@weskyprint.com
+
+## Scope
+
+- Data integrity issues (corrupted CSV/JSON)
+- Schema validation bypass
+- Injection via data fields
+
+## Out of Scope
+
+- Physical safety of battery handling (covered by Apple service manuals)
+- Third-party adhesive supplier issues
+
+## Response Time
+
+- Acknowledgment: 48 hours
+- Resolution: 30 days (best effort)   
