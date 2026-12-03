@@ -1,3 +1,7 @@
+The guide serves as a reference to ship customized (Right-to-Upgrade) Apple-proprietary silicon out of the box via Genuine ODM Apple.com Purchase.
+Altering a Used or Refurbished device does not implode cell-count or service hours spent on the device by an existing owner.
+
+
 # MacBook Battery Service Specifications
 Download the Workorder in .xlsx Microsoft Excel
 
@@ -155,5 +159,3 @@ echo "TimeToFullCharge            : $(ioreg -r -n AppleSmartBattery | awk -F'"' 
 | `Amperage` | `"Amperage"` (mA) | `ioreg -r -n AppleSmartBattery` |
 | `Name` | `"Name"` | `ioreg -r -n AppleSmartBattery` |   
 
-The guide serves as a reference to ship customized (Right-to-Upgrade) Apple-proprietary silicon out of the box via Genuine ODM Apple.com Purchase.
-Altering a Used or Refurbished device does not implode cell-count or service hours spent on the device by an existing owner.
