@@ -288,6 +288,7 @@ Reference Specifications and Quantification in Industry-leading Vendorship [Chem
 | **Decalin** | Merck | Battery R&D labs |
 ```
 
+```
 # Optical / Measurement (R&D)
 
 | Material | Trademark Owner | Procurement Buyers |
